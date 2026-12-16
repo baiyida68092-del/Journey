@@ -1,0 +1,9 @@
+JourneyPlaces.tsv
+Attribution: GeoNames (https://www.geonames.org/)
+Source: https://download.geonames.org/export/dump/cities15000.zip
+Licensed under Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Adapted for Journey. Selected populated places, localized and shortened names,
+rounded coordinates and added approximate lookup radii. The radii are not
+administrative boundaries. No endorsement by GeoNames is implied.

@@ -1,0 +1,41 @@
+name: Repository checks
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check release metadata and bundled resources
+        run: python3 Tools/check-repository.py
+  swift:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check build scripts and Swift syntax
+        run: |
+          for script in Tools/*.zsh Tests/*.zsh; do zsh -n "$script"; done
+          xcrun swiftc -frontend -parse MyApp/*.swift
+          xcrun swiftc -frontend -parse Tests/JourneyChecks.swift
+      - name: Run macOS tests on compatible hosts
+        run: |
+          if [ "$(sw_vers -productVersion | cut -d. -f1)" -ge 27 ] && [ "$(xcodebuild -version | awk '/^Xcode/ {print int($2)}')" -ge 27 ]; then
+            zsh Tools/build-mac.zsh test
+          else
+            echo "::notice::Full application tests require macOS and Xcode 27. Run zsh Tools/build-mac.zsh test on a supported Mac."
+            echo "Syntax checked. Application tests skipped because this runner lacks macOS or Xcode 27." >> "$GITHUB_STEP_SUMMARY"
+          fi

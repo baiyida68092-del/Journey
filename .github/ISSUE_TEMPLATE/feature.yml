@@ -1,0 +1,14 @@
+name: 功能建议
+description: 描述想改善的使用场景
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: 想完成什么？目前在哪一步遇到了困难？
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你希望 Journey 如何处理？

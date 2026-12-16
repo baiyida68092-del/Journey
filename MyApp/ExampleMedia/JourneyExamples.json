@@ -1,0 +1,1463 @@
+[
+  {
+    "id": "dolomiti",
+    "name": "多洛米蒂",
+    "latin": "Dolomiti",
+    "region": "意大利 · 南蒂罗尔",
+    "start": "2026-10-12",
+    "cover": "27586826",
+    "coords": [
+      46.6,
+      11.72
+    ],
+    "days": [
+      {
+        "date": "2026-10-12",
+        "title": "山脊上的风",
+        "place": "塞切达",
+        "note": "沿山脊往前走，草坡在云影里一会儿亮，一会儿暗。",
+        "photos": [
+          {
+            "id": "27586826",
+            "name": "塞切达的山脊",
+            "source": "https://www.pexels.com/photo/27586826/",
+            "width": 1440,
+            "height": 959,
+            "colors": [
+              "#b3cae5",
+              "#777a70",
+              "#475f2a",
+              "#676251",
+              "#3c462e"
+            ],
+            "hasHDR": true,
+            "hasSpatial": true
+          },
+          {
+            "id": "38912563",
+            "name": "向山口走去",
+            "source": "https://www.pexels.com/photo/38912563/",
+            "width": 1440,
+            "height": 909,
+            "colors": [
+              "#68644b",
+              "#46462a",
+              "#9c9496",
+              "#9dc0e9",
+              "#b7d8f5"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "29090839",
+            "name": "山尖起了云",
+            "source": "https://www.pexels.com/photo/29090839/",
+            "width": 1040,
+            "height": 1300,
+            "colors": [
+              "#777569",
+              "#4b4639",
+              "#b3b4b2",
+              "#9c9e94",
+              "#d0d1d0"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "27181091",
+            "name": "傍晚的岩壁",
+            "source": "https://www.pexels.com/photo/27181091/",
+            "width": 1440,
+            "height": 960,
+            "colors": [
+              "#a4c0d1",
+              "#0a1416",
+              "#698191",
+              "#394143",
+              "#203035"
+            ],
+            "hasHDR": true
+          }
+        ],
+        "coords": [
+          46.6,
+          11.725
+        ]
+      },
+      {
+        "date": "2026-10-13",
+        "title": "湖边的早晨",
+        "place": "布莱埃斯湖",
+        "note": "木船还系在岸边，山的轮廓在水里又出现了一次。",
+        "photos": [
+          {
+            "id": "15695557",
+            "name": "泊船的湖湾",
+            "source": "https://www.pexels.com/photo/15695557/",
+            "width": 1440,
+            "height": 960,
+            "colors": [
+              "#dfc1a2",
+              "#222517",
+              "#777361",
+              "#494a38",
+              "#28442f"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "29203848",
+            "name": "倒影里的绿",
+            "source": "https://www.pexels.com/photo/29203848/",
+            "width": 731,
+            "height": 1300,
+            "colors": [
+              "#89978a",
+              "#395431",
+              "#5f7b67",
+              "#b3baae",
+              "#d3dcd6"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "28217989",
+            "name": "木屋前的湖面",
+            "source": "https://www.pexels.com/photo/28217989/",
+            "width": 1440,
+            "height": 960,
+            "colors": [
+              "#363830",
+              "#585c4f",
+              "#9a978e",
+              "#e2dddd",
+              "#cac4c2"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "34450056",
+            "name": "山下的船屋",
+            "source": "https://www.pexels.com/photo/34450056/",
+            "width": 867,
+            "height": 1300,
+            "colors": [
+              "#5c4c36",
+              "#32281a",
+              "#9b8a77",
+              "#c3c8cd",
+              "#d0d5dc"
+            ],
+            "hasHDR": true
+          }
+        ],
+        "coords": [
+          46.694,
+          12.085
+        ]
+      },
+      {
+        "date": "2026-10-14",
+        "title": "沿着山谷回去",
+        "place": "富内斯山谷",
+        "note": "从草场回望，教堂的尖顶刚好落在群山之间。",
+        "photos": [
+          {
+            "id": "32563289",
+            "name": "山下的村庄",
+            "source": "https://www.pexels.com/photo/32563289/",
+            "width": 1440,
+            "height": 960,
+            "colors": [
+              "#aeb9bf",
+              "#253320",
+              "#698575",
+              "#546137",
+              "#3b5346"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "20229403",
+            "name": "草地上的小教堂",
+            "source": "https://www.pexels.com/photo/20229403/",
+            "width": 867,
+            "height": 1300,
+            "colors": [
+              "#cfcac3",
+              "#181b1a",
+              "#413b1f",
+              "#8f8b7e",
+              "#27291e"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "30368723",
+            "name": "云影落入山谷",
+            "source": "https://www.pexels.com/photo/30368723/",
+            "width": 1440,
+            "height": 1008,
+            "colors": [
+              "#606261",
+              "#404544",
+              "#84824e",
+              "#c1cfe0",
+              "#aab7c6"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "34456842",
+            "name": "山谷里的金色时刻",
+            "source": "https://www.pexels.com/photo/34456842/",
+            "width": 867,
+            "height": 1300,
+            "colors": [
+              "#4c2911",
+              "#29190d",
+              "#d8cfbc",
+              "#a97e51",
+              "#ece5d6"
+            ],
+            "hasHDR": true
+          }
+        ],
+        "coords": [
+          46.649,
+          11.72
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kyoto",
+    "name": "京都秋日",
+    "latin": "Kyoto",
+    "region": "日本 · 京都",
+    "start": "2026-11-12",
+    "cover": "35323182",
+    "coords": [
+      35.0,
+      135.78
+    ],
+    "days": [
+      {
+        "date": "2026-11-12",
+        "title": "山门与红叶",
+        "place": "东山",
+        "note": "午后的红叶，把塔身也染暖了。",
+        "photos": [
+          {
+            "id": "35323182",
+            "name": "秋山里的朱红",
+            "source": "https://www.pexels.com/photo/35323182/",
+            "width": 1440,
+            "height": 960,
+            "colors": [
+              "#70472b",
+              "#40392f",
+              "#715b46",
+              "#7f6951",
+              "#b5a99e"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "35323184",
+            "name": "枫叶间的塔",
+            "source": "https://www.pexels.com/photo/35323184/",
+            "width": 867,
+            "height": 1300,
+            "colors": [
+              "#8a1210",
+              "#3e120e",
+              "#4f3131",
+              "#987643",
+              "#63483f"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "34986180",
+            "name": "檐角",
+            "source": "https://www.pexels.com/photo/34986180/",
+            "width": 731,
+            "height": 1300,
+            "colors": [
+              "#192132",
+              "#716e61",
+              "#383539",
+              "#dae2d4",
+              "#c3ccbf"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "32660559",
+            "name": "东山的坡道",
+            "source": "https://www.pexels.com/photo/32660559/",
+            "width": 975,
+            "height": 1300,
+            "colors": [
+              "#ccc4bf",
+              "#af8d75",
+              "#2d2e26",
+              "#5c5446",
+              "#916446"
+            ],
+            "hasHDR": false
+          }
+        ],
+        "coords": [
+          34.995,
+          135.785
+        ]
+      },
+      {
+        "date": "2026-11-13",
+        "title": "穿过千本鸟居",
+        "place": "伏见稻荷",
+        "note": "山路上的鸟居一重接一重，光从缝隙里落下来。",
+        "photos": [
+          {
+            "id": "31419678",
+            "name": "千本鸟居",
+            "source": "https://www.pexels.com/photo/31419678/",
+            "width": 1440,
+            "height": 960,
+            "colors": [
+              "#68270b",
+              "#48200e",
+              "#90421c",
+              "#331a0f",
+              "#462c1b"
+            ],
+            "hasHDR": false
+          },
+          {
+            "id": "18848711",
+            "name": "檐上的秋色",
+            "source": "https://www.pexels.com/photo/18848711/",
+            "width": 1040,
+            "height": 1300,
+            "colors": [
+              "#c3942a",
+              "#21140a",
+              "#a43e11",
+              "#ecca87",
+              "#e2b04f"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "5777688",
+            "name": "回望鸟居",
+            "source": "https://www.pexels.com/photo/5777688/",
+            "width": 867,
+            "height": 1300,
+            "colors": [
+              "#3a150b",
+              "#120d0c",
+              "#692d1a",
+              "#1b1c1f",
+              "#161314"
+            ],
+            "hasHDR": false
+          }
+        ],
+        "coords": [
+          34.967,
+          135.773
+        ]
+      },
+      {
+        "date": "2026-11-14",
+        "title": "暮色中的小路",
+        "place": "祇园",
+        "note": "最后一盏街灯亮起时，石板路上还有人慢慢走着。",
+        "photos": [
+          {
+            "id": "sunlit-cafe",
+            "name": "窗边的草莓蛋糕",
+            "width": 1122,
+            "height": 1402,
+            "colors": ["#67281b", "#bf5824", "#e8c78f", "#783e13", "#e6ddc6"]
+          },
+          {
+            "id": "6547831",
+            "name": "灯亮起来",
+            "source": "https://www.pexels.com/photo/6547831/",
+            "width": 867,
+            "height": 1300,
+            "colors": [
+              "#462a20",
+              "#37436d",
+              "#9f847b",
+              "#1e284d",
+              "#545577"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "36900995",
+            "name": "塔下的蓝调时刻",
+            "source": "https://www.pexels.com/photo/36900995/",
+            "width": 867,
+            "height": 1300,
+            "colors": [
+              "#13609a",
+              "#030303",
+              "#5d97c5",
+              "#100c0a",
+              "#272934"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "15671680",
+            "name": "街巷的剪影",
+            "source": "https://www.pexels.com/photo/15671680/",
+            "width": 1440,
+            "height": 960,
+            "colors": [
+              "#050403",
+              "#0b0705",
+              "#565b66",
+              "#271f1e",
+              "#8e8b8f"
+            ],
+            "hasHDR": true
+          }
+        ],
+        "coords": [
+          35.003,
+          135.778
+        ]
+      }
+    ]
+  },
+  {
+    "id": "iceland",
+    "name": "冰岛南岸",
+    "latin": "South Coast",
+    "region": "冰岛 · 南海岸",
+    "start": "2026-08-21",
+    "cover": "28842593",
+    "coords": [
+      63.45,
+      -19.35
+    ],
+    "days": [
+      {
+        "date": "2026-08-21",
+        "title": "海浪留下的白线",
+        "place": "维克",
+        "note": "潮水在黑沙上划出一道白线，又慢慢退去。",
+        "photos": [
+          {
+            "id": "28842593",
+            "name": "黑沙上的浪线",
+            "source": "https://www.pexels.com/photo/28842593/",
+            "width": 1440,
+            "height": 1080,
+            "colors": [
+              "#3a4455",
+              "#475b68",
+              "#292f3e",
+              "#617685",
+              "#a9b7c6"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "29353508",
+            "name": "海岸的纹理",
+            "source": "https://www.pexels.com/photo/29353508/",
+            "width": 867,
+            "height": 1300,
+            "colors": [
+              "#252931",
+              "#415062",
+              "#738497",
+              "#9ba5b3",
+              "#b3b8c3"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "28929679",
+            "name": "浪沫",
+            "source": "https://www.pexels.com/photo/28929679/",
+            "width": 1440,
+            "height": 960,
+            "colors": [
+              "#ebeaef",
+              "#d6d6de",
+              "#030303",
+              "#090809",
+              "#65656c"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "24903764",
+            "name": "沿海的山路",
+            "source": "https://www.pexels.com/photo/24903764/",
+            "width": 1440,
+            "height": 1080,
+            "colors": [
+              "#0a101e",
+              "#8b99a5",
+              "#acb1bc",
+              "#c9c7cc",
+              "#525d63"
+            ],
+            "hasHDR": false
+          }
+        ],
+        "coords": [
+          63.419,
+          -19.005
+        ]
+      },
+      {
+        "date": "2026-08-22",
+        "title": "水声一路向南",
+        "place": "斯科加",
+        "note": "走近瀑布的时候，先碰到的是迎面而来的水雾。",
+        "photos": [
+          {
+            "id": "35429995",
+            "name": "草坡和瀑布",
+            "source": "https://www.pexels.com/photo/35429995/",
+            "width": 1440,
+            "height": 810,
+            "colors": [
+              "#687330",
+              "#2f3327",
+              "#525937",
+              "#e7ebef",
+              "#7d8a52"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "3593202",
+            "name": "瀑布脚下",
+            "source": "https://www.pexels.com/photo/3593202/",
+            "width": 1440,
+            "height": 960,
+            "colors": [
+              "#978f3a",
+              "#cfced1",
+              "#6b6231",
+              "#b7b597",
+              "#e1dfdf"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "10399171",
+            "name": "山坳里的白练",
+            "source": "https://www.pexels.com/photo/10399171/",
+            "width": 1440,
+            "height": 1080,
+            "colors": [
+              "#545413",
+              "#22230c",
+              "#8b8638",
+              "#fdfdfc",
+              "#ddd9be"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "5140515",
+            "name": "向南的公路",
+            "source": "https://www.pexels.com/photo/5140515/",
+            "width": 1440,
+            "height": 810,
+            "colors": [
+              "#a69d72",
+              "#847c5d",
+              "#4e5138",
+              "#c1c9a1",
+              "#bbb382"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "12871790",
+            "name": "雾下的远方",
+            "source": "https://www.pexels.com/photo/12871790/",
+            "width": 1440,
+            "height": 960,
+            "colors": [
+              "#e8eaed",
+              "#4c4430",
+              "#3e3627",
+              "#59523c",
+              "#afaca5"
+            ],
+            "hasHDR": true
+          }
+        ],
+        "coords": [
+          63.533,
+          -19.511
+        ]
+      }
+    ]
+  },
+  {
+    "id": "paris",
+    "name": "巴黎散步",
+    "latin": "Paris",
+    "region": "法国 · 巴黎",
+    "start": "2025-10-25",
+    "cover": "24186967",
+    "coords": [
+      48.8566,
+      2.3522
+    ],
+    "days": [
+      {
+        "date": "2025-10-25",
+        "title": "塞纳河畔的半日",
+        "place": "塞纳河畔",
+        "note": "走过河岸和街角的露台，傍晚又看见了那座塔。",
+        "photos": [
+          {
+            "id": "24186967",
+            "name": "花店门口",
+            "source": "https://www.pexels.com/photo/24186967/",
+            "width": 867,
+            "height": 1300,
+            "colors": [
+              "#806d69",
+              "#452c2c",
+              "#96b9e1",
+              "#9ba3b0",
+              "#afc8e6"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "29389532",
+            "name": "秋天的河岸",
+            "source": "https://www.pexels.com/photo/29389532/",
+            "width": 1440,
+            "height": 810,
+            "colors": [
+              "#a69167",
+              "#635b39",
+              "#dad9de",
+              "#cec3b9",
+              "#e0dfe4"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "4039924",
+            "name": "街角的红色露台",
+            "source": "https://www.pexels.com/photo/4039924/",
+            "width": 867,
+            "height": 1300,
+            "colors": [
+              "#22221e",
+              "#4f4337",
+              "#7d7665",
+              "#afa798",
+              "#bfd9e3"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "17308899",
+            "name": "从街尽头望去",
+            "source": "https://www.pexels.com/photo/17308899/",
+            "width": 975,
+            "height": 1300,
+            "colors": [
+              "#2e2820",
+              "#16130f",
+              "#524739",
+              "#c3ced9",
+              "#989085"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "11578771",
+            "name": "树影下的咖啡馆",
+            "source": "https://www.pexels.com/photo/11578771/",
+            "width": 867,
+            "height": 1300,
+            "colors": [
+              "#121510",
+              "#524432",
+              "#9f8874",
+              "#c3c4c0",
+              "#c9c9c4"
+            ],
+            "hasHDR": false
+          },
+          {
+            "id": "30162793",
+            "name": "雨后的座椅",
+            "source": "https://www.pexels.com/photo/30162793/",
+            "width": 975,
+            "height": 1300,
+            "colors": [
+              "#816d59",
+              "#412d1e",
+              "#a59b91",
+              "#c4c2be",
+              "#e2e5e7"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "34204442",
+            "name": "街口的午后",
+            "source": "https://www.pexels.com/photo/34204442/",
+            "width": 867,
+            "height": 1300,
+            "colors": [
+              "#6a502f",
+              "#352c1b",
+              "#918161",
+              "#bdad8c",
+              "#e1d8bb"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "17746493",
+            "name": "傍晚的橱窗",
+            "source": "https://www.pexels.com/photo/17746493/",
+            "width": 975,
+            "height": 1300,
+            "colors": [
+              "#403f3c",
+              "#232121",
+              "#2e2b29",
+              "#708393",
+              "#432b28"
+            ],
+            "hasHDR": false
+          }
+        ],
+        "coords": [
+          48.8566,
+          2.3522
+        ]
+      }
+    ]
+  },
+  {
+    "id": "xuhui-walk",
+    "experience": "walk",
+    "name": "梧桐树下的散步",
+    "latin": "Shanghai citywalk",
+    "region": "上海 · 徐汇",
+    "start": "2026-11-29",
+    "cover": "37238918",
+    "coords": [
+      31.209,
+      121.437
+    ],
+    "days": [
+      {
+        "date": "2026-11-29",
+        "title": "周日的街头",
+        "place": "徐汇街头",
+        "note": "路过街角的老房子，又沿着梧桐树多走了一站。",
+        "photos": [
+          {
+            "id": "37238918",
+            "name": "街角的老房子",
+            "source": "https://www.pexels.com/photo/37238918/",
+            "width": 1400,
+            "height": 934,
+            "colors": [
+              "#635041",
+              "#2b221f",
+              "#9b7b59",
+              "#bd9a73",
+              "#d4c3ad"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "32445253",
+            "name": "梧桐树下",
+            "source": "https://www.pexels.com/photo/32445253/",
+            "width": 1400,
+            "height": 1051,
+            "colors": [
+              "#515d4c",
+              "#363f30",
+              "#6a7569",
+              "#838b81",
+              "#b1b4ab"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "31348771",
+            "name": "路口的弧线",
+            "source": "https://www.pexels.com/photo/31348771/",
+            "width": 1400,
+            "height": 1050,
+            "colors": [
+              "#676e71",
+              "#74b2cd",
+              "#403d3c",
+              "#89b8ce",
+              "#72a0b6"
+            ],
+            "hasHDR": false
+          },
+          {
+            "id": "37238919",
+            "name": "沿街的窗",
+            "source": "https://www.pexels.com/photo/37238919/",
+            "width": 900,
+            "height": 1350,
+            "colors": [
+              "#584a3c",
+              "#282322",
+              "#767661",
+              "#8698a1",
+              "#b6bec4"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "35183642",
+            "name": "砖墙与落叶",
+            "source": "https://www.pexels.com/photo/35183642/",
+            "width": 1012,
+            "height": 1350,
+            "colors": [
+              "#786d64",
+              "#5b4737",
+              "#e5eef6",
+              "#8a8783",
+              "#dadfe2"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "36675812",
+            "name": "在人行道上",
+            "source": "https://www.pexels.com/photo/36675812/",
+            "width": 1012,
+            "height": 1350,
+            "colors": [
+              "#64683e",
+              "#2e2d1b",
+              "#a29f98",
+              "#b5bcc0",
+              "#cad5e1"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "37617877",
+            "name": "转进小路",
+            "source": "https://www.pexels.com/photo/37617877/",
+            "width": 1012,
+            "height": 1350,
+            "colors": [
+              "#62653f",
+              "#313a23",
+              "#adaea6",
+              "#8f926d",
+              "#c6c8c1"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "36675811",
+            "name": "散步的尽头",
+            "source": "https://www.pexels.com/photo/36675811/",
+            "width": 1012,
+            "height": 1350,
+            "colors": [
+              "#6b6c48",
+              "#3c3923",
+              "#a79b94",
+              "#b8b5ad",
+              "#d2d3d1"
+            ],
+            "hasHDR": true
+          }
+        ],
+        "coords": [
+          31.209,
+          121.437
+        ],
+        "times": [
+          "14:10",
+          "16:05"
+        ],
+        "spots": [
+          {
+            "name": "武康路南口",
+            "coords": [
+              31.2028,
+              121.4303
+            ],
+            "photoIDs": [
+              "37238918",
+              "32445253",
+              "31348771"
+            ]
+          },
+          {
+            "name": "武康路街区",
+            "coords": [
+              31.2069,
+              121.434
+            ],
+            "photoIDs": [
+              "37238919",
+              "35183642",
+              "36675812"
+            ]
+          },
+          {
+            "name": "安福路口",
+            "coords": [
+              31.211,
+              121.4382
+            ],
+            "photoIDs": [
+              "37617877",
+              "36675811"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gallery-afternoon",
+    "experience": "exhibition",
+    "name": "周六去看展",
+    "latin": "Gallery afternoon",
+    "region": "上海 · 徐汇滨江一带",
+    "start": "2026-11-21",
+    "cover": "17541553",
+    "coords": null,
+    "days": [
+      {
+        "date": "2026-11-21",
+        "title": "展厅的午后",
+        "place": "美术馆",
+        "note": "在木构装置前停了很久，然后才走进下一个展厅。",
+        "photos": [
+          {
+            "id": "17541553",
+            "name": "展厅里的光",
+            "source": "https://www.pexels.com/photo/17541553/",
+            "width": 1400,
+            "height": 933,
+            "colors": [
+              "#1c0b09",
+              "#817366",
+              "#5d3e2e",
+              "#9d8874",
+              "#bba890"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "19968237",
+            "name": "黄色的展墙",
+            "source": "https://www.pexels.com/photo/19968237/",
+            "width": 900,
+            "height": 1350,
+            "colors": [
+              "#a14a2b",
+              "#bd9964",
+              "#d9ca7e",
+              "#e5dca1",
+              "#eff2f8"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "15867096",
+            "name": "灯下的展品",
+            "source": "https://www.pexels.com/photo/15867096/",
+            "width": 900,
+            "height": 1350,
+            "colors": [
+              "#251001",
+              "#5a2903",
+              "#0d0502",
+              "#421d02",
+              "#6e4c2b"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "26424630",
+            "name": "高处的画",
+            "source": "https://www.pexels.com/photo/26424630/",
+            "width": 900,
+            "height": 1350,
+            "colors": [
+              "#ded2cb",
+              "#766459",
+              "#e2d7d0",
+              "#cdbfb6",
+              "#e7dfdb"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "10356533",
+            "name": "穿过红色的拱门",
+            "source": "https://www.pexels.com/photo/10356533/",
+            "width": 900,
+            "height": 1350,
+            "colors": [
+              "#1e1211",
+              "#0e0c0c",
+              "#38201c",
+              "#773e2f",
+              "#b76a56"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "30282087",
+            "name": "玻璃顶下",
+            "source": "https://www.pexels.com/photo/30282087/",
+            "width": 1012,
+            "height": 1350,
+            "colors": [
+              "#bdbebc",
+              "#a09d96",
+              "#504d44",
+              "#8c857c",
+              "#746f67"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "17907844",
+            "name": "看画的人",
+            "source": "https://www.pexels.com/photo/17907844/",
+            "width": 1012,
+            "height": 1350,
+            "colors": [
+              "#1b1e1c",
+              "#ccccbb",
+              "#237e81",
+              "#3d382f",
+              "#352429"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "16842473",
+            "name": "并排坐一会儿",
+            "source": "https://www.pexels.com/photo/16842473/",
+            "width": 1012,
+            "height": 1350,
+            "colors": [
+              "#b2966e",
+              "#442f28",
+              "#7c5845",
+              "#d9d5cc",
+              "#d2d2cc"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "9221316",
+            "name": "白色展厅",
+            "source": "https://www.pexels.com/photo/9221316/",
+            "width": 1400,
+            "height": 933,
+            "colors": [
+              "#8b6739",
+              "#b5b5b5",
+              "#bcbfc0",
+              "#c3c6c8",
+              "#a89983"
+            ],
+            "hasHDR": false
+          },
+          {
+            "id": "15867144",
+            "name": "墙上的字",
+            "source": "https://www.pexels.com/photo/15867144/",
+            "width": 900,
+            "height": 1350,
+            "colors": [
+              "#908071",
+              "#96928e",
+              "#a3a4a8",
+              "#5a4c43",
+              "#aeb1b9"
+            ],
+            "hasHDR": false
+          },
+          {
+            "id": "11843513",
+            "name": "长椅前",
+            "source": "https://www.pexels.com/photo/11843513/",
+            "width": 1400,
+            "height": 1000,
+            "colors": [
+              "#4f4c4b",
+              "#2f2b2b",
+              "#706d6c",
+              "#8e8b8a",
+              "#b4b0b0"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "5726843",
+            "name": "出口前的展墙",
+            "source": "https://www.pexels.com/photo/5726843/",
+            "width": 1400,
+            "height": 883,
+            "colors": [
+              "#b2b2b2",
+              "#7d7d7d",
+              "#1a1a1a",
+              "#363636",
+              "#515151"
+            ],
+            "hasHDR": false
+          }
+        ],
+        "times": [
+          "13:30",
+          "15:40"
+        ],
+        "area": {
+          "name": "徐汇滨江",
+          "coords": [
+            31.171,
+            121.456
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "lakeside-camp",
+    "name": "湖边露营",
+    "latin": "Lakeside camp",
+    "region": "林间营地",
+    "start": "2026-10-24",
+    "cover": "12174611",
+    "coords": null,
+    "days": [
+      {
+        "date": "2026-10-24",
+        "title": "搭帐篷的傍晚",
+        "place": "湖边营地",
+        "note": "",
+        "photos": [
+          {
+            "id": "12174611",
+            "name": "林间的帐篷",
+            "source": "https://www.pexels.com/photo/12174611/",
+            "width": 1400,
+            "height": 935,
+            "colors": [
+              "#292526",
+              "#464745",
+              "#6e7a79",
+              "#eeeff0",
+              "#b9c6cb"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "12623152",
+            "name": "扎营",
+            "source": "https://www.pexels.com/photo/12623152/",
+            "width": 1012,
+            "height": 1350,
+            "colors": [
+              "#57513f",
+              "#343727",
+              "#727056",
+              "#908d71",
+              "#b8b7a0"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "12623158",
+            "name": "炉火升起来",
+            "source": "https://www.pexels.com/photo/12623158/",
+            "width": 1012,
+            "height": 1350,
+            "colors": [
+              "#615e54",
+              "#78776b",
+              "#3a4136",
+              "#8d8b80",
+              "#b6b8b3"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "6271727",
+            "name": "灯下的湖面",
+            "source": "https://www.pexels.com/photo/6271727/",
+            "width": 1400,
+            "height": 933,
+            "colors": [
+              "#2d1c0f",
+              "#14110d",
+              "#c5a382",
+              "#69513e",
+              "#d7c4b1"
+            ],
+            "hasHDR": true
+          }
+        ],
+        "times": [
+          "16:40",
+          "19:15"
+        ]
+      },
+      {
+        "date": "2026-10-25",
+        "title": "醒在树林里",
+        "place": "湖边营地",
+        "note": "",
+        "photos": [
+          {
+            "id": "31458423",
+            "name": "清晨的水边",
+            "source": "https://www.pexels.com/photo/31458423/",
+            "width": 1400,
+            "height": 788,
+            "colors": [
+              "#c0bfb9",
+              "#0b0c0a",
+              "#5f5d3f",
+              "#323520",
+              "#212217"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "9745210",
+            "name": "树梢的光",
+            "source": "https://www.pexels.com/photo/9745210/",
+            "width": 1400,
+            "height": 933,
+            "colors": [
+              "#13120b",
+              "#232016",
+              "#3e3c2b",
+              "#726a4c",
+              "#b3b5a4"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "21939709",
+            "name": "从树林望出去",
+            "source": "https://www.pexels.com/photo/21939709/",
+            "width": 760,
+            "height": 1350,
+            "colors": [
+              "#151d0f",
+              "#879799",
+              "#3f4c3f",
+              "#b5c1c3",
+              "#e2e9e9"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "6271665",
+            "name": "收起椅子",
+            "source": "https://www.pexels.com/photo/6271665/",
+            "width": 1400,
+            "height": 933,
+            "colors": [
+              "#313220",
+              "#703622",
+              "#716d4e",
+              "#c3cac7",
+              "#adb3ad"
+            ],
+            "hasHDR": true
+          }
+        ],
+        "times": [
+          "07:10",
+          "09:30"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "west-lake-park",
+    "name": "去湖边走走",
+    "latin": "West Lake park walk",
+    "region": "杭州 · 西湖",
+    "start": "2025-12-02",
+    "cover": "20700876",
+    "coords": [
+      30.251,
+      120.151
+    ],
+    "days": [
+      {
+        "date": "2025-12-02",
+        "title": "公园里的两小时",
+        "place": "西湖公园",
+        "note": "沿着湖边走了两个小时，树下的人来来往往。",
+        "photos": [
+          {
+            "id": "20700876",
+            "name": "树下的步道",
+            "source": "https://www.pexels.com/photo/20700876/",
+            "width": 1012,
+            "height": 1350,
+            "colors": [
+              "#6c4d26",
+              "#866130",
+              "#4c3515",
+              "#a67937",
+              "#dcb987"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "34968196",
+            "name": "岸边的船",
+            "source": "https://www.pexels.com/photo/34968196/",
+            "width": 1400,
+            "height": 933,
+            "colors": [
+              "#b1b1b0",
+              "#3b322a",
+              "#bfbfc0",
+              "#8a8a84",
+              "#c6c5c7"
+            ],
+            "hasHDR": false
+          },
+          {
+            "id": "34968204",
+            "name": "垂柳下",
+            "source": "https://www.pexels.com/photo/34968204/",
+            "width": 1400,
+            "height": 933,
+            "colors": [
+              "#495741",
+              "#5b6a4f",
+              "#2e3a31",
+              "#717e5c",
+              "#b4bab4"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "36873727",
+            "name": "湖上的小船",
+            "source": "https://www.pexels.com/photo/36873727/",
+            "width": 760,
+            "height": 1350,
+            "colors": [
+              "#b8c5c7",
+              "#d3dce2",
+              "#889792",
+              "#dbe2e8",
+              "#e0e5eb"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "29126487",
+            "name": "靠岸时",
+            "source": "https://www.pexels.com/photo/29126487/",
+            "width": 1400,
+            "height": 933,
+            "colors": [
+              "#4d4b30",
+              "#c3d1dd",
+              "#949e99",
+              "#cddbe3",
+              "#d7e0e5"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "34432212",
+            "name": "走过长堤",
+            "source": "https://www.pexels.com/photo/34432212/",
+            "width": 1400,
+            "height": 933,
+            "colors": [
+              "#424743",
+              "#161815",
+              "#ece5e8",
+              "#a29f9f",
+              "#efeaed"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "30629864",
+            "name": "远处的塔",
+            "source": "https://www.pexels.com/photo/30629864/",
+            "width": 900,
+            "height": 1350,
+            "colors": [
+              "#90adc0",
+              "#c3cad0",
+              "#332f2b",
+              "#555454",
+              "#7a858e"
+            ],
+            "hasHDR": true
+          },
+          {
+            "id": "34432214",
+            "name": "望向对岸",
+            "source": "https://www.pexels.com/photo/34432214/",
+            "width": 1400,
+            "height": 933,
+            "colors": [
+              "#151816",
+              "#4a5051",
+              "#e4dade",
+              "#e6dfe3",
+              "#c0babe"
+            ],
+            "hasHDR": true
+          }
+        ],
+        "coords": [
+          30.251,
+          120.151
+        ],
+        "times": [
+          "14:05",
+          "16:05"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+* text=auto
+*.swift text eol=lf
+*.metal text eol=lf
+*.zsh text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+*.tsv text eol=lf
+*.bin binary
+*.mlmodel binary
+*.metallib binary
+*.jpg binary
+*.png binary
+*.webp binary

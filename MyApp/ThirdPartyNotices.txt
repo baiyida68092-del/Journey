@@ -1,0 +1,26 @@
+Journey for Mac
+
+Journey code and documentation — MIT. See Journey-LICENSE.txt.
+The following materials are governed by their own terms.
+
+Depth Anything V2 Small by Lihe Yang et al., Core ML conversion distributed by Apple.
+Apache License 2.0. See DepthAnythingV2-LICENSE.txt.
+https://github.com/DepthAnything/Depth-Anything-V2
+https://developer.apple.com/machine-learning/models/
+
+JourneyPlaces.tsv is adapted from GeoNames cities15000 (CC BY 4.0).
+See GeoNames-LICENSE.txt for changes and attribution.
+https://www.geonames.org/
+
+Radix Colors by Modulz and WorkOS. MIT. See RadixColors-LICENSE.txt.
+https://github.com/radix-ui/colors
+
+Sample photography from Pexels, used for the interactive example journeys.
+Individual source links are recorded in JourneyExamples.json.
+https://www.pexels.com/license/
+
+Map tiles by OpenFreeMap https://openfreemap.org/
+© OpenMapTiles https://openmaptiles.org/
+Map data © OpenStreetMap contributors (ODbL)
+https://www.openstreetmap.org/copyright
+Apple Maps is provided by MapKit. No map tiles are included in this distribution.

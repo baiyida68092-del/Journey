@@ -1,0 +1,27 @@
+name: 问题反馈
+description: 报告可复现的故障或显示问题
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: 请勿公开私人照片、坐标、文件路径和令牌。涉及隐私漏洞时请查看 SECURITY.md。
+  - type: input
+    id: version
+    attributes:
+      label: Journey 版本、macOS 版本和芯片
+      placeholder: Journey 1.0.0，macOS 27.3，M1
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请说明能否使用内置示例旅程复现。
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 预期与实际结果
+    validations:
+      required: true

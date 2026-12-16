@@ -1,0 +1,38 @@
+# macOS and Xcode
+.DS_Store
+._*
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+DerivedData/
+.build/
+build/
+dist/
+*.app/
+*.dSYM/
+*.xcarchive/
+*.xcresult/
+*.ipa
+*.dmg
+*.zip
+*.log
+*.mlmodelc/
+.swiftpm/
+# Local configuration and signing
+.env
+.env.*
+*.local.xcconfig
+*.p12
+*.p8
+*.key
+*.pem
+*.cer
+*.mobileprovision
+*.provisionprofile
+*.keychain*
+# Local libraries
+*.photoslibrary/
+*.sqlite*
+*.mov
+*.mp4
