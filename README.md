@@ -1,70 +1,85 @@
-<p align="center"><img src="docs/images/journey-mac.jpg" width="1280" alt="Journey for Mac 宣传图，多洛米蒂的山脊在 Mac 屏幕边缘散成光点"></p>
+<h1 align="center">一趟旅行，一本能走进去的杂志</h1>
 
-<p align="center"><strong>Journey 把 Mac 里的照片编成旅途杂志。在封面上就能翻完三天的京都。</strong></p>
+<p align="center">拍了几百张照片，想重温一趟旅行，还得从头翻相册？<br>
+<strong>Journey 在 Mac 上自动整理照片，每趟旅行独立成册。</strong><br>
+把光标停在喜欢的照片上，就能走进三维画面，换个角度看当时的风景。</p>
 
-<p align="center"><a href="https://github.com/baiyida68092-del/Journey/releases/latest"><b>下载 Mac 版</b></a>　·　<a href="#try">先看示例</a>　·　<a href="README.en.md">English</a><br>
+<p align="center"><a href="https://github.com/baiyida68092-del/Journey/releases/latest"><b>下载 Mac 版</b></a>　·　<a href="#try">先用示例体验</a>　·　<a href="README.en.md">English</a><br>
 <sub>Apple 芯片 · macOS 27 及以上 · 简体中文 · MIT 开源</sub></p>
 
-<p align="center"><img src="docs/images/covers.gif" width="800" alt="光标划过上海和京都两本旅途杂志。标题和底图错开移动，京都的封面依次露出伏见稻荷、东山和祇园。"></p>
+<p align="center"><img src="docs/images/journey-mac.jpg" width="1280" alt="Journey for Mac 宣传图，屏幕里的山脊在边缘散成光点"></p>
 
-看右边那本《京都秋日》。从左往右划，伏见稻荷的朱红屋檐、东山的秋叶、祇园的暮色从字底下掠过。仔细看，**连封面下的小地名也跟着换了。**
+## 从出发到回家，自动收进同一册
 
-封面最多放三张照片。你收藏过的照片更容易被选中。要是连拍了十几张相似的塔，Journey 会尽量给别的日子、别的风景留个位置。排字时，也会看看画面里有没有人脸，尽量把字让开。
+一次旅行跨了好几天，途中换过城市，照片里还夹着车票截图。连接系统「照片」后，Journey 会根据拍摄时间和沿途的停留地点，把同一趟旅行的照片按天排好，跳过识别出的截屏。**不用先建相册，也不用一张张往里加。**
 
-## 光标停一下，走进山里
+周末看场展、沿街走一下午，也有机会单独成册。
 
-<p align="center"><img src="docs/images/into-the-frame.gif" alt="多洛米蒂的近处岩壁移出视野，草坡和远山在三维点云中分开，最后回到原照" width="720"></p>
+<p align="center"><img src="docs/images/covers.gif" width="800" alt="光标划过两本旅途杂志，文字和底图错开移动，照片和下方的拍摄地点一起切换"></p>
 
-打开旅途，光标扫过照片会带起几粒光点。在同一个地方停 **2.5 秒**，光点散开，照片就展开成三维点云。
+**还没点开，就能先翻几页。** 光标划过封面，沿途的照片在标题下切换，拍摄地点也跟着变。点开一册，从上次读到的那天接着看。
 
-试试盯着左边的岩壁，拖动一下。岩壁从眼前掠过去，远处的山尖几乎没动。按一下空格看原片，再按一下，回到刚才的位置。
+Journey 会优先考虑你收藏的照片，为封面选出最多三张，尽量兼顾不同的日子和场景。排版时，标题会尽量避开人脸。你也可以自己定封面、换版式，用自己的话给这一趟起个名字。
 
-普通照片也能玩。Journey 在 Mac 上估算景物的远近，有可用的原始深度数据就优先用它。上面这段动图来自「导出入画短片」。想发给朋友，存成 **8 秒的 MP4** 就行。[看这张原照](https://www.pexels.com/photo/27586826/)
+## 一张普通照片，也能走进去
 
-## 「上次来，这里有棵树吗？」
+在旅途的照片流里，光标轻轻扫过，会带起几粒光点。**停留 2.5 秒，照片就会展开成三维点云。**
 
-有些照片，隔几年再看才有意思。比如又走到同一个街角，店招换了，树长高了。你记得在那里拍过一张，至于哪一年，早忘了。
+<p align="center"><img src="docs/images/into-the-frame.gif" width="720" alt="照片展开成点云，随着视角移动，近处的岩壁掠过，远山几乎不动"></p>
 
-在自己的图库里，两趟旅途相隔至少 30 天，照片的拍摄地点相距 150 米以内，就有机会在主页看到「重逢」。打开「叠看」，把中间的线左右拖一拖。想知道当时还拍了什么，点下面的日期就能回到那天。
+拖动视角，近处的岩壁从眼前掠过，远处的山尖几乎没动。按空格看一眼原片，再按一下，回到刚才的深度。
 
-## 只记得东山那座塔
+Journey 会读取照片自带的深度信息，普通照片则由 Mac 在本机估算远近。想把这一幕发给同行的人，可以直接导出 **8 秒的 MP4 短片**。
 
-在示例里按 <kbd>⌘</kbd> <kbd>K</kbd>，输入 `京都`，76 张照片里还剩 11 张。加上 `东山`，只剩 4 张。
+## 忘了日期，也能找回那一天
 
-<p align="center"><img src="docs/images/kyoto-search.png" width="572" alt="搜索京都 东山，同一页里可以打开整趟旅途、拍摄当天或单张照片"></p>
+按 <kbd>⌘</kbd> <kbd>K</kbd>，输入还记得的地名。**一次搜索，能打开一张照片、拍摄当天，或整趟旅程。** 朋友问起合照那天还去了哪儿，点一下日期就能接着翻。
 
-发张照片给朋友，点缩略图就好。要是朋友问「那天还去了哪儿？」，点上面的「东山」，整天的照片都在。
+<p align="center"><img src="docs/images/kyoto-search.png" width="500" alt="同一组搜索结果按旅途、拍摄日和单张照片展示"></p>
 
-<p align="center"><img src="docs/images/topics.gif" width="528" alt="光标依次滑过照片地图、美食、人物，折叠地图抬起，甜点盘转动，两张相纸展开"></p>
+只记得去过的街区，可以从地图上找。要是记得那顿饭，或者一起吃饭的人，就从「美食」或「人物」翻起。同一张聚餐照可以同时出现在两本专辑里。
 
-记得那块草莓蛋糕，忘了店名？打开「美食」找找。朋友端着蛋糕的那张合照，可能在「人物」里也有一份。
+<p align="center"><img src="docs/images/topics.gif" width="528" alt="光标依次滑过照片地图、美食和人物，折叠地图抬起，餐盘转动，相纸展开"></p>
 
-### 拍了很多，回家慢慢挑
+**挑片挑到一半？** 下次选「未挑片」就能继续。遇到同一画面拍了好几遍，用「寻找相似照片」对照，再批量标记入选或略过。原片仍留在系统「照片」里。
 
-Mac 的「照片」照常保管原片。Journey 整理时会跳过识别出的截屏，遇到很相似的照片，优先留意你收藏过的那张。
+## 再去一次，看看哪里变了
 
-- **同一个角度拍了好几张**，打开其中一张，选「寻找相似照片」，按构图和颜色找相近的画面。
-- **昨晚挑到一半**，今天在「照片浏览」里选「未挑片」接着挑。可以批量入选、略过，最后只看入选里四星及以上的照片。
-- **想把这趟留着以后看**，点封面下的书签。下次打开，还能接着上次读到的那一天。
+第二次站在同一个街角，你可能已经忘了第一次拍过什么。
+
+「重逢」会在你的图库里找出不同旅途中在附近拍下的两张照片。打开「叠看」，左右拖动分界线，看看树长高了多少，街边那家店还在不在。点任一日期，就能回到那次旅行。
 
 <a id="try"></a>
 
-## 第一次打开，先看示例
+## 先试一趟，无需开放私人图库
 
 [下载 Journey 1.0.0](https://github.com/baiyida68092-del/Journey/releases/download/v1.0.0/Journey-1.0.0-macOS-arm64.zip)　·　[版本说明](https://github.com/baiyida68092-del/Journey/releases/tag/v1.0.0)　·　[SHA-256 校验文件](https://github.com/baiyida68092-del/Journey/releases/download/v1.0.0/Journey-1.0.0-macOS-arm64.zip.sha256)
 
-解压后将 Journey 拖入「应用程序」。当前安装包使用 ad hoc 签名，未经 Apple 公证，macOS 可能阻止打开。也可以按下方步骤自行构建。
+解压后将 Journey 拖入「应用程序」。当前安装包使用 ad hoc 签名，未经 Apple 公证，macOS 可能阻止打开。也可按下方说明从源码构建。
 
-欢迎页选「先看示例」，无需开放私人图库。可以先点「体验入画」，也可以直接试试上面的搜索。准备好后，再导入文件或连接系统「照片」。
+欢迎页选「先看示例」，划过一本封面，再点开它，把光标停在一张照片上。想看自己的旅途时，再连接系统「照片」或导入文件。
 
-**照片整理、封面排版和深度估计都在 Mac 上完成。** 获取 iCloud 原件和地图时可能联网。[查看隐私说明](PRIVACY.md)
+照片分组、封面排版和深度估计在 Mac 上完成。地图和 iCloud 原件可能需要联网，导入与自动归档会在本机保存副本。[了解数据如何处理](PRIVACY.md)
+
+---
+
+<a id="在本机构建"></a>
+
+## 技术实现
+
+Journey 用 SwiftUI 构建界面，通过 PhotoKit 读取授权范围内的照片。
+
+| 体验 | 实现思路 | 源码入口 |
+| --- | --- | --- |
+| 自动成册 | 结合常去地点、拍摄间隔和移动距离判断跨天行程，用画面指纹和亮度识别近似照片。 | [行程识别](MyApp/JourneyExperience.swift) · [图库分组](MyApp/JourneyLibrary.swift) |
+| 杂志封面 | 综合收藏、评分和场景差异选片。结合人脸位置与明暗分布排字，文字和照片各自响应光标。 | [选片](MyApp/JourneyEditions.swift) · [排版](MyApp/JourneyCoverLayout.swift) · [视差](MyApp/JourneyLiveCover.swift) |
+| 三维入画 | 优先读取原片深度，缺失时通过 Core ML 运行 Depth Anything V2 Small。Metal 绘制点云，单张照片无法还原被遮挡的景物。 | [深度](MyApp/JourneyDepth.swift) · [渲染](MyApp/PassageRenderer.swift) · [短片导出](MyApp/PassageMovie.swift) |
+| 找片与重逢 | 相似搜索比较边缘、色彩和宽高比。重逢匹配相隔至少 30 天、拍摄点相距不超过 150 米的跨旅途照片，降低日常通勤的干扰。 | [检索](MyApp/PhotoCatalog.swift) · [相似度](MyApp/PhotoSimilarity.swift) · [重逢](MyApp/JourneyReunion.swift) |
+
+<a id="build"></a>
 
 <details>
-<summary>开发者入口 · 构建、测试与校验</summary>
-
-头图是用示例山景制作的 Mac 宣传图。封面和专辑动图由 Journey 的 SwiftUI 组件按预设光标轨迹渲染。[静态首页](docs/images/library.jpg) · [封面选片](MyApp/JourneyEditions.swift) · [文字与照片视差](MyApp/JourneyLiveCover.swift) · [重逢匹配](MyApp/JourneyReunion.swift)
-
-SwiftUI 和 PhotoKit 负责图库体验，Core ML 运行 Depth Anything V2 Small，Metal 绘制点云。可从[旅途提取](MyApp/JourneyExperience.swift)、[组合筛选](MyApp/PhotoCatalog.swift)、[深度处理](MyApp/JourneyDepth.swift)和[空间交互](MyApp/JourneyPassageView.swift)读起。
+<summary>本地构建、测试与校验</summary>
 
 使用完整的 Xcode，在仓库根目录运行以下命令。已在 Xcode 27.3 和 macOS 27.3 上验证。
 
@@ -80,6 +95,13 @@ zsh Tools/build-mac.zsh
 ```sh
 shasum -a 256 -c Journey-1.0.0-macOS-arm64.zip.sha256
 ```
+
+</details>
+
+<details>
+<summary>演示素材</summary>
+
+头图为示例山景的宣传合成图。封面与专辑动图使用预设光标轨迹驱动 SwiftUI 组件，点云动图来自应用导出的短片。[静态首页](docs/images/library.jpg) · [示例原照](https://www.pexels.com/photo/27586826/)
 
 </details>
 
