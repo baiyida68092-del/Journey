@@ -1,108 +1,114 @@
-<h1 align="center">一趟旅行，一本能走进去的杂志</h1>
+<h1 align="center">Journey · 一趟旅行，一本能走进去的杂志</h1>
 
-<p align="center">拍了几百张照片，想重温一趟旅行，还得从头翻相册？<br>
-<strong>Journey 在 Mac 上自动整理照片，每趟旅行独立成册。</strong><br>
-把光标停在喜欢的照片上，就能走进三维画面，换个角度看当时的风景。</p>
+<p align="center"><strong>Journey turns the photos on your Mac into travel magazines you can step inside.</strong></p>
 
-<p align="center"><a href="https://github.com/baiyida68092-del/Journey/releases/latest"><b>下载 Mac 版</b></a>　·　<a href="#try">先用示例体验</a>　·　<a href="README.en.md">English</a><br>
-<sub>Apple 芯片 · macOS 27 及以上 · 简体中文 · MIT 开源</sub></p>
+<p align="center">一趟旅行拍了几百张照片，回来想从头看一遍，还得先挑照片、建相册？<br>
+Journey 自动把每趟旅行整理成册。翻到喜欢的照片，停下光标，就能走进三维画面。</p>
 
-<p align="center"><img src="docs/images/journey-mac.jpg" width="1280" alt="Journey for Mac 宣传图，屏幕里的山脊在边缘散成光点"></p>
+<p align="center"><a href="#download"><strong>下载 Mac 版 · Download</strong></a>　·　<a href="README.en.md">English README</a></p>
 
-## 从出发到回家，自动收进同一册
+<p align="center"><img src="docs/images/journey-mac.jpg" width="1120" alt="Journey for Mac，屏幕里的山脊在边缘散成光点"></p>
 
-一次旅行跨了好几天，途中换过城市，照片里还夹着车票截图。连接系统「照片」后，Journey 会根据拍摄时间和沿途的停留地点，把同一趟旅行的照片按天排好，跳过识别出的截屏。**不用先建相册，也不用一张张往里加。**
+## 📖 每趟旅行，自动成册
 
-周末看场展、沿街走一下午，也有机会单独成册。
+*Journey groups your photos by trip. Skim the cover to preview different days.*
 
-<p align="center"><img src="docs/images/covers.gif" width="800" alt="光标划过两本旅途杂志，文字和底图错开移动，照片和下方的拍摄地点一起切换"></p>
+连接 Mac 的「照片」，Journey 会根据拍摄时间和沿途的停留地点，把跨了几天、换过城市的行程按天排好。周末看场展、沿街散个步，也有机会单独成册。
 
-**还没点开，就能先翻几页。** 光标划过封面，沿途的照片在标题下切换，拍摄地点也跟着变。点开一册，从上次读到的那天接着看。
+<p align="center"><img src="docs/images/covers.gif" width="760" alt="光标划过两本杂志，封面文字与照片分层移动，地点随照片切换"></p>
 
-Journey 会优先考虑你收藏的照片，为封面选出最多三张，尽量兼顾不同的日子和场景。排版时，标题会尽量避开人脸。你也可以自己定封面、换版式，用自己的话给这一趟起个名字。
+划过封面，沿途的照片从标题下掠过。Journey 会优先考虑你收藏的照片，尽量从不同日子和场景里挑出最多三张。封面、版式和标题都能自己改。
 
-## 一张普通照片，也能走进去
+<br>
 
-在旅途的照片流里，光标轻轻扫过，会带起几粒光点。**停留 2.5 秒，照片就会展开成三维点云。**
+## ✨ 走进一张普通照片
 
-<p align="center"><img src="docs/images/into-the-frame.gif" width="720" alt="照片展开成点云，随着视角移动，近处的岩壁掠过，远山几乎不动"></p>
+*Hover for 2.5 seconds to explore a photo in 3D. Export the moment as an eight-second film.*
 
-拖动视角，近处的岩壁从眼前掠过，远处的山尖几乎没动。按空格看一眼原片，再按一下，回到刚才的深度。
+打开一册旅途。光标扫过照片，带起几粒光点。**停留 2.5 秒**，画面展开成三维点云。拖一拖，近处的岩壁掠过眼前，远处的山尖几乎没动。
 
-Journey 会读取照片自带的深度信息，普通照片则由 Mac 在本机估算远近。想把这一幕发给同行的人，可以直接导出 **8 秒的 MP4 短片**。
+<p align="center"><img src="docs/images/into-the-frame.gif" width="680" alt="近处岩壁与远处山峰随视角移动产生视差，随后回到原片"></p>
 
-## 忘了日期，也能找回那一天
+普通照片也能试，Journey 会在 Mac 上估算景物的远近。按空格对照原片，或导出一段 **8 秒短片**发给同行的人。
 
-按 <kbd>⌘</kbd> <kbd>K</kbd>，输入还记得的地名。**一次搜索，能打开一张照片、拍摄当天，或整趟旅程。** 朋友问起合照那天还去了哪儿，点一下日期就能接着翻。
+<br>
 
-<p align="center"><img src="docs/images/kyoto-search.png" width="500" alt="同一组搜索结果按旅途、拍摄日和单张照片展示"></p>
+## 🗺️ 从一个地点、一顿饭，回到整趟旅行
 
-只记得去过的街区，可以从地图上找。要是记得那顿饭，或者一起吃饭的人，就从「美食」或「人物」翻起。同一张聚餐照可以同时出现在两本专辑里。
+*Browse across trips by place, food or people. Open a photo’s trip to see the rest of that day.*
 
-<p align="center"><img src="docs/images/topics.gif" width="528" alt="光标依次滑过照片地图、美食和人物，折叠地图抬起，餐盘转动，相纸展开"></p>
+<p align="center"><img src="docs/images/topics.gif" width="528" alt="光标依次滑过照片地图、美食和人物三个入口"></p>
 
-**挑片挑到一半？** 下次选「未挑片」就能继续。遇到同一画面拍了好几遍，用「寻找相似照片」对照，再批量标记入选或略过。原片仍留在系统「照片」里。
+[系统「照片」](https://support.apple.com/guide/photos/find-and-name-people-and-pets-phtad9d981ab/mac)能按人名找照片。Journey 的「人物」把不同旅程里拍到人的画面放在一起，不用先标注姓名。**一张朋友端着蛋糕的照片，可以同时出现在「美食」和「人物」里。**
 
-## 再去一次，看看哪里变了
+- **记得在哪儿**　从照片地图点开一处停留，浏览在那里拍的照片，点旅程名回到当天。
+- **记得吃了什么、和谁一起**　在美食或人物专辑里找到那张合照。右键选「查看所属旅程」，就能接着看那顿饭之前和之后去了哪儿。
 
-第二次站在同一个街角，你可能已经忘了第一次拍过什么。
+<br>
 
-「重逢」会在你的图库里找出不同旅途中在附近拍下的两张照片。打开「叠看」，左右拖动分界线，看看树长高了多少，街边那家店还在不在。点任一日期，就能回到那次旅行。
+## 🌓 同一个地方，两次到访
 
-<a id="try"></a>
+*Slide between two visits to the same place. Select either date to reopen that trip.*
 
-## 先试一趟，无需开放私人图库
+「重逢」会在不同旅程中，寻找相隔至少 30 天、拍摄地点相距 150 米以内的两张照片。打开「叠看」，拖动分界线对照两次的风景。想多看一会儿，点下方的日期就能回到那天。
 
-[下载 Journey 1.0.0](https://github.com/baiyida68092-del/Journey/releases/download/v1.0.0/Journey-1.0.0-macOS-arm64.zip)　·　[版本说明](https://github.com/baiyida68092-del/Journey/releases/tag/v1.0.0)　·　[SHA-256 校验文件](https://github.com/baiyida68092-del/Journey/releases/download/v1.0.0/Journey-1.0.0-macOS-arm64.zip.sha256)
+<p align="center"><img src="docs/images/reunion.gif" width="480" alt="重逢演示，移动分界线对照同一条街白天和入夜后的样子"><br>
+<sub>示例照片与模拟日期 · Sample photos and illustrative dates</sub></p>
 
-解压后将 Journey 拖入「应用程序」。当前安装包使用 ad hoc 签名，未经 Apple 公证，macOS 可能阻止打开。也可按下方说明从源码构建。
+<br>
 
-欢迎页选「先看示例」，划过一本封面，再点开它，把光标停在一张照片上。想看自己的旅途时，再连接系统「照片」或导入文件。
+## 🔎 忘了日期，也能找回那一天
 
-照片分组、封面排版和深度估计在 Mac 上完成。地图和 iCloud 原件可能需要联网，导入与自动归档会在本机保存副本。[了解数据如何处理](PRIVACY.md)
+*One search brings up the trip, the day and individual photos.*
+
+按 <kbd>⌘</kbd> <kbd>K</kbd>，输入还记得的地名。同一页里，点缩略图能看大图，点拍摄日能回顾当天的行程，点旅程名能打开整册。
+
+<p align="center"><img src="docs/images/kyoto-search.png" width="440" alt="搜索结果同时列出整趟旅途、拍摄日和单张照片"></p>
 
 ---
 
+<a id="try"></a>
+<a id="download"></a>
+
+## 📥 下载与安装 · Download
+
+**[下载 Journey 1.0.0 for Mac（ZIP）](https://github.com/yida007Pro/Journey/releases/download/v1.0.0/Journey-1.0.0-macOS-arm64.zip)**　·　[GitHub Releases](https://github.com/yida007Pro/Journey/releases/latest)
+
+Apple 芯片 · macOS 27 或更高版本 · 简体中文界面
+
+解压后将 Journey 拖入「应用程序」。首次打开选「先看示例」，无需授权私人图库。当前版本采用 ad hoc 签名，未经 Apple 公证，macOS 可能阻止打开。
+
+照片整理和深度估计在本机完成。导入或自动归档会保存本地副本，地图和 iCloud 原件可能需要联网。[隐私说明](PRIVACY.md)
+
 <a id="在本机构建"></a>
-
-## 技术实现
-
-Journey 用 SwiftUI 构建界面，通过 PhotoKit 读取授权范围内的照片。
-
-| 体验 | 实现思路 | 源码入口 |
-| --- | --- | --- |
-| 自动成册 | 结合常去地点、拍摄间隔和移动距离判断跨天行程，用画面指纹和亮度识别近似照片。 | [行程识别](MyApp/JourneyExperience.swift) · [图库分组](MyApp/JourneyLibrary.swift) |
-| 杂志封面 | 综合收藏、评分和场景差异选片。结合人脸位置与明暗分布排字，文字和照片各自响应光标。 | [选片](MyApp/JourneyEditions.swift) · [排版](MyApp/JourneyCoverLayout.swift) · [视差](MyApp/JourneyLiveCover.swift) |
-| 三维入画 | 优先读取原片深度，缺失时通过 Core ML 运行 Depth Anything V2 Small。Metal 绘制点云，单张照片无法还原被遮挡的景物。 | [深度](MyApp/JourneyDepth.swift) · [渲染](MyApp/PassageRenderer.swift) · [短片导出](MyApp/PassageMovie.swift) |
-| 找片与重逢 | 相似搜索比较边缘、色彩和宽高比。重逢匹配相隔至少 30 天、拍摄点相距不超过 150 米的跨旅途照片，降低日常通勤的干扰。 | [检索](MyApp/PhotoCatalog.swift) · [相似度](MyApp/PhotoSimilarity.swift) · [重逢](MyApp/JourneyReunion.swift) |
-
 <a id="build"></a>
 
-<details>
-<summary>本地构建、测试与校验</summary>
+## 🛠️ 开发与构建 · Development
 
-使用完整的 Xcode，在仓库根目录运行以下命令。已在 Xcode 27.3 和 macOS 27.3 上验证。
+SwiftUI · PhotoKit · Vision · Core ML · Metal
+
+<details>
+<summary>技术实现与源码入口</summary>
+
+- [行程识别](MyApp/JourneyExperience.swift) 综合常去地点、时间间隔和移动距离，结合画面指纹减少重复照片。
+- [封面选片](MyApp/JourneyEditions.swift) 综合收藏、评分和场景差异。[排版](MyApp/JourneyCoverLayout.swift) 考虑人脸和局部明暗，[文字与底图](MyApp/JourneyLiveCover.swift) 分层响应光标。
+- [深度估计](MyApp/JourneyDepth.swift) 优先使用原片深度，缺失时通过 Core ML 运行 Depth Anything V2 Small。[Metal 渲染器](MyApp/PassageRenderer.swift) 绘制点云，单张照片无法还原被遮挡的景物。
+- [主题专辑](MyApp/JourneyAlbumIndex.swift) 用 Vision 分别判断食物和人物，不记录人物身份。[重逢](MyApp/JourneyReunion.swift) 按地理位置筛选不同旅途中的照片，减少频繁通勤带来的干扰。
+
+</details>
+
+<details>
+<summary>本地构建与测试</summary>
+
+安装完整的 Xcode，在仓库根目录运行以下命令。已在 macOS 27.3 和 Xcode 27.3 上验证。
 
 ```sh
 zsh Tools/build-mac.zsh test
 zsh Tools/build-mac.zsh
 ```
 
-最后一行会给出 `Journey.app` 路径。也可打开 `Journey.xcodeproj`，选择 `MyApp` 和 My Mac。缺少 Metal Toolchain 时脚本会校验并使用随附着色器库。修改着色器后需安装工具链。运行 `zsh Tools/package-mac.zsh` 可生成安装包和校验文件。
-
-将下载包和校验文件放入同一目录并运行
-
-```sh
-shasum -a 256 -c Journey-1.0.0-macOS-arm64.zip.sha256
-```
+脚本最后会输出应用路径。缺少 Metal Toolchain 时会校验并使用随附的着色器库。修改着色器后需安装该工具链。
 
 </details>
 
-<details>
-<summary>演示素材</summary>
-
-头图为示例山景的宣传合成图。封面与专辑动图使用预设光标轨迹驱动 SwiftUI 组件，点云动图来自应用导出的短片。[静态首页](docs/images/library.jpg) · [示例原照](https://www.pexels.com/photo/27586826/)
-
-</details>
-
-[更新记录](CHANGELOG.md) · [参与开发](CONTRIBUTING.md) · [反馈问题](https://github.com/baiyida68092-del/Journey/issues/new/choose) · [安全反馈](SECURITY.md) · [MIT 许可](LICENSE) · [第三方素材与依赖](THIRD_PARTY.md)
+[参与开发](CONTRIBUTING.md) · [MIT 许可](LICENSE) · [第三方声明](THIRD_PARTY.md)

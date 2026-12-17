@@ -1,106 +1,102 @@
-<h1 align="center">Every trip, a magazine you can step inside</h1>
+<h1 align="center">Journey · A travel magazine you can step inside</h1>
 
-<p align="center">Hundreds of photos from one trip. Do you really want to spend the evening sorting them?<br>
-<strong>Journey automatically sorts your photos by trip on your Mac and turns each trip into a magazine.</strong><br>
-Linger on a favorite shot to step into the scene and look around.</p>
+<p align="center">Home with hundreds of pictures and no time to sort them?<br>
+<strong>Journey turns the photos on your Mac into a magazine for each trip.</strong><br>
+Skim the cover, open a day and linger on a favorite shot to explore it in 3D.</p>
 
-<p align="center"><a href="https://github.com/baiyida68092-del/Journey/releases/latest"><b>Download for Mac</b></a>　·　<a href="#try">Try the sample trips</a>　·　<a href="README.md">简体中文</a><br>
-<sub>Apple silicon · macOS 27 or later · Simplified Chinese interface · MIT</sub></p>
+<p align="center"><a href="#download"><strong>Download for Mac</strong></a>　·　<a href="README.md">简体中文</a></p>
 
-<p align="center"><img src="docs/images/journey-mac.jpg" width="1280" alt="Journey for Mac promotional artwork showing a mountain ridge dissolving into points at the edge of the display"></p>
+<p align="center"><img src="docs/images/journey-mac.jpg" width="1120" alt="Journey for Mac with a mountain ridge dissolving into points at the edge of the display"></p>
 
-## One trip, even when you change cities
+## 📖 One trip, one issue
 
-A few days away can leave you with hundreds of photos and a handful of ticket screenshots. Connect Apple Photos and Journey uses the times, locations and stops along the way to work out which pictures belong together. It skips recognized screenshots and lays out the trip day by day. **You can start reading without making an album first.**
+Connect Apple Photos and Journey uses capture times and stops along the way to group pictures across days and cities. A walk across town or an afternoon at an exhibition can get its own issue too.
 
-An afternoon at an exhibition or a walk across town can get its own issue too.
+<p align="center"><img src="docs/images/covers.gif" width="760" alt="The pointer skims two covers. The lettering moves independently as the photos and locations change."></p>
 
-<p align="center"><img src="docs/images/covers.gif" width="800" alt="The pointer skims two covers. The type and pictures move independently and the location changes with each photo."></p>
+Move across the cover to preview up to three pictures. Journey gives favorites extra weight and tries to include different days and scenes. Choose your own cover shot, change the layout or write a title of your own.
 
-**Skim a trip right on the cover.** Slide the pointer across it to see different stops pass beneath the lettering. The location changes with each picture. Open the issue to pick up on the day you last viewed.
+<br>
 
-Journey picks up to three shots, giving favorites extra weight and making room for different days and scenes. It looks for faces when placing the type. You can choose the cover photo, change the layout and write a title of your own.
+## ✨ Step into an ordinary photo
 
-## Step into an ordinary photo
+Open a trip and move the pointer across a picture. A few particles follow it. **Hold still for 2.5 seconds** and the image opens into a 3D point cloud. Drag to shift your viewpoint. The cliff slides past while the distant peaks barely move.
 
-Brush the pointer across a photo in a trip and a few particles follow it. **Hold still for 2.5 seconds and the picture opens into a 3D point cloud.**
+<p align="center"><img src="docs/images/into-the-frame.gif" width="680" alt="The foreground and distant peaks move at different speeds before the view returns to the original photo"></p>
 
-<p align="center"><img src="docs/images/into-the-frame.gif" width="720" alt="As the viewpoint moves through a point cloud, the near cliff sweeps past while distant peaks barely move."></p>
+Journey estimates depth on your Mac when the photo has no depth data. Press Space to check the original, or export an **eight-second MP4** to send to a friend.
 
-Drag to shift your viewpoint. Watch the cliff slide past while the distant peaks barely move. Press Space to see the original, then press again to return to the same depth.
+<br>
 
-Journey reads depth data from the photo when available. For an ordinary shot, it estimates depth on your Mac. Export an **eight-second MP4** to send the scene to someone who was there.
+## 🗺️ Find a trip through a place, a meal or a face
 
-## Find the day, even if you forgot the date
+<p align="center"><img src="docs/images/topics.gif" width="528" alt="The map lifts, the plate turns and two prints fan out as the pointer passes"></p>
 
-Press <kbd>⌘</kbd> <kbd>K</kbd> and type a place you remember. **One search lets you open a picture, the day you took it or the entire trip.** When a friend asks what else you did that day, the answer is right above the photo.
+[Apple Photos](https://support.apple.com/guide/photos/find-and-name-people-and-pets-phtad9d981ab/mac) lets you look up people by name. Journey’s People album gathers shots of people across trips without asking who anyone is. **A photo of a friend holding a birthday cake can appear in both Food and People.**
 
-<p align="center"><img src="docs/images/kyoto-search.png" width="500" alt="A single search returns a trip, a day and individual pictures."></p>
+- **Remember the place?** Select a stop on the photo map, browse the pictures taken there and open the trip to revisit that day.
+- **Remember dinner?** Look in Food (美食) or People (人物). Right-click a photo that belongs to a trip and choose **查看所属旅程** to see where you went before and after the meal.
 
-Remember the neighborhood? Browse the map. Remember dinner or the people at the table? Try **美食** (Food) or **人物** (People). A group shot over dinner can appear in both.
+<br>
 
-<p align="center"><img src="docs/images/topics.gif" width="528" alt="The map lifts, the plate turns and two prints fan out as the pointer moves across the cards."></p>
+## 🌓 One place, two visits
 
-**Halfway through picking the keepers?** Select **未挑片** to see what’s left. Use **寻找相似照片** to compare takes of the same scene, then mark picks and skips in batches. Your originals stay in Apple Photos.
+Journey looks for photos from separate trips taken at least 30 days apart and within 150 metres of each other. Open **重逢**, choose **叠看** and drag the divider to compare the two visits. Select either date to reopen that day.
 
-## See what changed between visits
+<p align="center"><img src="docs/images/reunion.gif" width="480" alt="A moving divider reveals the same street in daylight and after dark"><br>
+<sub>Sample photos and illustrative dates</sub></p>
 
-The second time you stand on the same corner, you may have forgotten what you photographed the first time.
+<br>
 
-**重逢** pairs photos taken near each other on separate trips in your library. Choose **叠看** and slide the divider. How much taller is that tree? Is the shop still there? Select either date to go back to that visit.
+## 🔎 Find the day without the date
 
-<a id="try"></a>
+Press <kbd>⌘</kbd> <kbd>K</kbd> and enter a place you remember. One search lets you open a single picture, the day you took it or the entire trip.
 
-## Try Journey without granting photo access
-
-[Download Journey 1.0.0](https://github.com/baiyida68092-del/Journey/releases/download/v1.0.0/Journey-1.0.0-macOS-arm64.zip)　·　[Release notes](https://github.com/baiyida68092-del/Journey/releases/tag/v1.0.0)　·　[SHA-256 checksum](https://github.com/baiyida68092-del/Journey/releases/download/v1.0.0/Journey-1.0.0-macOS-arm64.zip.sha256)
-
-Unzip the app and move it to Applications. This build is ad hoc signed and has not been notarized by Apple. macOS may block it. You can also build from source using the instructions below.
-
-Choose **先看示例** on the welcome screen. Skim a cover, open it and rest the pointer on a photo. The samples need no photo permissions. Connect Apple Photos or import files when you’re ready.
-
-Photo grouping, cover layout and depth estimation run on your Mac. Maps and iCloud originals may use the network. Imports and automatic archiving can store local copies. [Read the privacy notes](PRIVACY.md).
+<p align="center"><img src="docs/images/kyoto-search.png" width="440" alt="A place search returns one trip, one day and individual photos"></p>
 
 ---
 
-## How it works
+<a id="try"></a>
+<a id="download"></a>
 
-Journey uses SwiftUI for the interface and PhotoKit to read the photos you authorize.
+## 📥 Download and install
 
-| Experience | Approach | Source |
-| --- | --- | --- |
-| Trip detection | Familiar places, time gaps and distance help connect days. Image fingerprints and brightness help identify near duplicates. | [Trip detection](MyApp/JourneyExperience.swift) · [Grouping](MyApp/JourneyLibrary.swift) |
-| Live covers | Favorites, ratings and scene variety guide the selection. Faces and local brightness inform type placement. The type and photograph respond independently to the pointer. | [Selection](MyApp/JourneyEditions.swift) · [Layout](MyApp/JourneyCoverLayout.swift) · [Motion](MyApp/JourneyLiveCover.swift) |
-| Spatial photos | Journey prefers embedded depth, falling back to Depth Anything V2 Small on Core ML. Metal draws the point cloud. A single view cannot recover hidden scenery. | [Depth](MyApp/JourneyDepth.swift) · [Rendering](MyApp/PassageRenderer.swift) · [Export](MyApp/PassageMovie.swift) |
-| Search and return visits | Visual matching compares edges, colors and aspect ratios. Return visits must be at least 30 days apart and within 150 metres. Frequently visited areas are filtered to reduce routine matches. | [Search](MyApp/PhotoCatalog.swift) · [Similarity](MyApp/PhotoSimilarity.swift) · [Return visits](MyApp/JourneyReunion.swift) |
+**[Download Journey 1.0.0 for Mac (ZIP)](https://github.com/yida007Pro/Journey/releases/download/v1.0.0/Journey-1.0.0-macOS-arm64.zip)**　·　[GitHub Releases](https://github.com/yida007Pro/Journey/releases/latest)
+
+Apple silicon · macOS 27 or later · Simplified Chinese interface
+
+Unzip Journey and drag it to Applications. Choose **先看示例** on the welcome screen to try the sample trips without granting photo access. This release is ad hoc signed and has not been notarized by Apple. macOS may block it.
+
+Photo grouping and depth estimation run locally. Imports and automatic archiving can save local copies. Maps and iCloud originals may use the network. [Privacy notes](PRIVACY.md)
 
 <a id="build"></a>
 
-<details>
-<summary>Build, test and verify locally</summary>
+## 🛠️ Development
 
-Run these commands at the repository root with full Xcode. Tested with Xcode 27.3 on macOS 27.3.
+SwiftUI · PhotoKit · Vision · Core ML · Metal
+
+<details>
+<summary>How it works and where to find the code</summary>
+
+- [Trip detection](MyApp/JourneyExperience.swift) uses familiar places, time gaps and travel distances. Image fingerprints help reduce near duplicates.
+- [Cover selection](MyApp/JourneyEditions.swift) weighs favorites, ratings and scene variety. [Layout](MyApp/JourneyCoverLayout.swift) accounts for faces and local brightness. [Type and photos](MyApp/JourneyLiveCover.swift) respond independently to pointer movement.
+- [Depth processing](MyApp/JourneyDepth.swift) prefers embedded depth and falls back to Depth Anything V2 Small on Core ML. [Metal](MyApp/PassageRenderer.swift) draws the point cloud. A single photo cannot recover hidden scenery.
+- [Albums](MyApp/JourneyAlbumIndex.swift) use Vision to detect food and people independently without recording anyone’s identity. [Return visits](MyApp/JourneyReunion.swift) use nearby locations across trips and filter frequently visited areas to reduce routine matches.
+
+</details>
+
+<details>
+<summary>Build and test locally</summary>
+
+Install full Xcode and run these commands from the repository root. Tested on macOS 27.3 with Xcode 27.3.
 
 ```sh
 zsh Tools/build-mac.zsh test
 zsh Tools/build-mac.zsh
 ```
 
-The script prints the path to `Journey.app`. Alternatively, open `Journey.xcodeproj` and select the `MyApp` scheme and My Mac. The script verifies and uses the bundled Metal library when the toolchain is missing. Shader changes require the Metal toolchain. Run `zsh Tools/package-mac.zsh` to create the archive and checksum.
-
-To verify a download, run this command in the folder with the archive and checksum file.
-
-```sh
-shasum -a 256 -c Journey-1.0.0-macOS-arm64.zip.sha256
-```
+The script prints the app path. It verifies and uses the bundled shader library if the Metal Toolchain is missing. Install the toolchain to rebuild modified shaders.
 
 </details>
 
-<details>
-<summary>Demo credits</summary>
-
-The hero is a promotional composite. The cover and album GIFs use SwiftUI views with a scripted pointer. The point cloud GIF comes from an in-app film export. [Still preview](docs/images/library.jpg) · [Original photograph](https://www.pexels.com/photo/27586826/)
-
-</details>
-
-[Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Feedback](https://github.com/baiyida68092-del/Journey/issues/new/choose) · [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [MIT license](LICENSE) · [Third-party credits](THIRD_PARTY.md)
+[Contributing](CONTRIBUTING.md) · [MIT license](LICENSE) · [Third-party notices](THIRD_PARTY.md)
